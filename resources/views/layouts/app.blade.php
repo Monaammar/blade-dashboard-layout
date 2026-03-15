@@ -41,7 +41,7 @@
 
     <div class="flex h-screen w-full overflow-hidden">
 
-<aside class="hidden md:flex flex-none w-[76px] h-screen bg-[#F2F2F2] dark:bg-[#1A1A1A] flex-col justify-between items-center py-[24px] border-r border-[#E5E5E5] dark:border-[#333] transition-colors duration-300">
+        <aside class="hidden md:flex flex-none w-[76px] h-screen bg-[#F2F2F2] dark:bg-[#1A1A1A] flex-col justify-between items-center py-[24px] border-r border-[#E5E5E5] dark:border-[#333] transition-colors duration-300">
             <div class="flex flex-col items-center gap-[24px] w-full">
 
                 <div class="flex items-center justify-center w-[46px] h-[46px]">
@@ -154,28 +154,28 @@
             <x-sidebar />
         </div>
 
-       <div class="flex-1 flex flex-col h-screen overflow-hidden">
-    
-    <div class="md:hidden flex items-center justify-between p-4 bg-[#F2F2F2] dark:bg-[#1A1A1A] border-b border-[#E5E5E5] dark:border-[#333] flex-none">
-        <div class="flex items-center gap-2">
-            <div class="w-8 h-8 bg-[#FF8000] rounded-lg"></div>
-            <span class="font-bold dark:text-white">Project</span>
-        </div>
-        
-        <button @click="openMainSidebar = !openMainSidebar" class="p-2 rounded-md hover:bg-white dark:hover:bg-[#262626] transition-colors">
-            <svg class="w-6 h-6 stroke-[#262626] dark:stroke-white" fill="none" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-            </svg>
-        </button>
-    </div>
+        <div class="flex-1 flex flex-col h-screen overflow-hidden">
 
-    <main class="flex-1 overflow-y-auto custom-scrollbar bg-white dark:bg-[#0D0D0D]">
-        <div class="p-8">
-            @yield('content')
-        </div>
-    </main>
+            <div class="md:hidden flex items-center justify-between p-4 bg-[#F2F2F2] dark:bg-[#1A1A1A] border-b border-[#E5E5E5] dark:border-[#333] flex-none">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-[#FF8000] rounded-lg"></div>
+                    <span class="font-bold dark:text-white">Project</span>
+                </div>
 
-</div>
+                <button @click="openMainSidebar = !openMainSidebar" class="p-2 rounded-md hover:bg-white dark:hover:bg-[#262626] transition-colors">
+                    <svg class="w-6 h-6 stroke-[#262626] dark:stroke-white" fill="none" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <main class="flex-1 overflow-y-auto custom-scrollbar bg-white dark:bg-[#0D0D0D]">
+                <div class="p-8">
+                    @yield('content')
+                </div>
+            </main>
+
+        </div>
     </div>
 </body>
 
